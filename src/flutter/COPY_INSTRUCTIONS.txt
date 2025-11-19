@@ -1,0 +1,170 @@
+DIGITAL DEFENSE - FLUTTER PROJECT COPY INSTRUCTIONS
+===================================================
+
+QUICK START - Copy These Files to Your Local Machine:
+
+Step 1: Create New Flutter Project Locally
+-------------------------------------------
+Open terminal/command prompt on your computer:
+
+  flutter create digital_defense
+  cd digital_defense
+
+
+Step 2: Copy These Files (in order)
+------------------------------------
+
+ROOT CONFIGURATION FILES:
+1. pubspec.yaml              - Package dependencies
+2. analysis_options.yaml     - Linting rules
+3. .gitignore               - Git ignore rules
+
+LIB DIRECTORY - MAIN CODE:
+4. lib/main.dart                              - App entry point
+5. lib/theme/app_theme.dart                   - Color theme & styling
+6. lib/providers/app_state.dart               - State management
+
+SCREENS (lib/screens/):
+7. lib/screens/main_screen.dart               - Main navigation
+8. lib/screens/dashboard_screen.dart          - Dashboard view
+9. lib/screens/threat_alerts_screen.dart      - Threat alerts
+10. lib/screens/educational_content_screen.dart - Learning content
+11. lib/screens/community_screen.dart          - Community forum
+12. lib/screens/reporting_tools_screen.dart    - Report threats
+13. lib/screens/user_profile_screen.dart       - User profile
+
+WIDGETS (lib/widgets/):
+14. lib/widgets/app_header.dart               - App bar
+15. lib/widgets/stat_card.dart                - Stat cards
+16. lib/widgets/security_score_widget.dart    - Security score
+17. lib/widgets/recent_alerts_widget.dart     - Recent alerts
+18. lib/widgets/threat_alert_card.dart        - Alert cards
+19. lib/widgets/content_card.dart             - Content cards
+20. lib/widgets/community_post_card.dart      - Post cards
+
+MODELS (lib/models/):
+21. lib/models/threat_alert.dart              - Alert data model
+22. lib/models/educational_content.dart       - Content data model
+23. lib/models/community_post.dart            - Post data model
+
+PLATFORM FILES (Optional - Flutter will generate these):
+24. android/app/src/main/AndroidManifest.xml  - Android config
+25. ios/Runner/Info.plist                     - iOS config
+
+DOCUMENTATION:
+26. README.md                                 - Project overview
+27. SETUP.md                                  - Setup instructions
+
+
+Step 3: Install Dependencies
+-----------------------------
+After copying all files:
+
+  flutter pub get
+
+
+Step 4: Run the App
+-------------------
+  flutter run
+
+
+MANUAL COPY METHOD:
+===================
+
+For each file listed above:
+1. Click the file in the file browser (left panel)
+2. Select all content (Ctrl+A or Cmd+A)
+3. Copy (Ctrl+C or Cmd+C)
+4. Create the same file in your local project
+5. Paste the content (Ctrl+V or Cmd+V)
+6. Save the file
+
+
+DIRECTORY STRUCTURE TO CREATE:
+==============================
+
+digital_defense/
+├── lib/
+│   ├── main.dart
+│   ├── theme/
+│   │   └── app_theme.dart
+│   ├── providers/
+│   │   └── app_state.dart
+│   ├── screens/
+│   │   ├── main_screen.dart
+│   │   ├── dashboard_screen.dart
+│   │   ├── threat_alerts_screen.dart
+│   │   ├── educational_content_screen.dart
+│   │   ├── community_screen.dart
+│   │   ├── reporting_tools_screen.dart
+│   │   └── user_profile_screen.dart
+│   ├── widgets/
+│   │   ├── app_header.dart
+│   │   ├── stat_card.dart
+│   │   ├── security_score_widget.dart
+│   │   ├── recent_alerts_widget.dart
+│   │   ├── threat_alert_card.dart
+│   │   ├── content_card.dart
+│   │   └── community_post_card.dart
+│   └── models/
+│       ├── threat_alert.dart
+│       ├── educational_content.dart
+│       └── community_post.dart
+├── android/
+│   └── app/
+│       └── src/
+│           └── main/
+│               └── AndroidManifest.xml
+├── ios/
+│   └── Runner/
+│       └── Info.plist
+├── pubspec.yaml
+├── analysis_options.yaml
+└── README.md
+
+
+VERIFICATION:
+=============
+
+After copying all files, run:
+
+  flutter doctor          # Check Flutter installation
+  flutter pub get         # Install dependencies
+  flutter analyze         # Check for errors
+  flutter run            # Run the app
+
+
+TOTAL FILES: 27
+ESTIMATED TIME: 15-20 minutes for manual copy
+
+
+TROUBLESHOOTING:
+===============
+
+Error: "No pubspec.yaml found"
+→ Make sure you copied pubspec.yaml to the project root
+
+Error: "Target of URI doesn't exist"
+→ Check that all lib/ files are copied correctly
+
+Error: "flutter command not found"
+→ Install Flutter SDK from https://flutter.dev
+
+
+FEATURES INCLUDED:
+==================
+
+✓ Dashboard with security score and stats
+✓ Real-time threat alerts with filtering
+✓ Educational content library
+✓ Community discussion forum
+✓ Threat reporting system
+✓ User profile management
+✓ Cyberthreat color palette (dark theme)
+✓ Bottom navigation
+✓ Material Design 3 components
+✓ Provider state management
+
+
+For detailed setup instructions, see SETUP.md
+For project overview, see README.md
